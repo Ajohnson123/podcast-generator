@@ -1,0 +1,142 @@
+:root {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #111827;
+  background: linear-gradient(120deg, #f1f5f9, #dbeafe);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header h1 {
+  margin-bottom: 4px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.card {
+  background: #ffffffd9;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+}
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
+}
+
+input,
+textarea,
+select {
+  padding: 8px;
+  border: 1px solid #94a3b8;
+  border-radius: 8px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+fieldset {
+  border: 1px solid #94a3b8;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.disabled-option {
+  opacity: 0.55;
+}
+
+.toggle {
+  flex-direction: row;
+  align-items: center;
+}
+
+.tab-list {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.tab-list button {
+  border: 1px solid #64748b;
+  border-radius: 8px;
+  background: #f8fafc;
+  padding: 6px 10px;
+}
+
+.tab-list button.active {
+  background: #0f766e;
+  color: white;
+  border-color: #0f766e;
+}
+
+pre {
+  white-space: pre-wrap;
+  line-height: 1.4;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 8px 4px;
+  font-size: 13px;
+}
+
+.generate-panel button {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #111827;
+  color: white;
+}
+
+.error {
+  color: #b91c1c;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+

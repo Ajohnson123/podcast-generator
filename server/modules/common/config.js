@@ -1,0 +1,10 @@
+export const SERVER_PORT = Number(process.env.PORT || 4000);
+export const OPENAI_API_KEY = process.env.OPENAI_API_KEY || "";
+export const OPENAI_BASE_URL = process.env.OPENAI_BASE_URL || "https://api.openai.com/v1";
+export const OPENAI_TEXT_MODEL = process.env.OPENAI_TEXT_MODEL || "gpt-4.1-mini";
+export const OPENAI_TTS_MODEL = process.env.OPENAI_TTS_MODEL || "gpt-4o-mini-tts";
+export const OPENAI_TTS_VOICE = process.env.OPENAI_TTS_VOICE || "alloy";
+export const ENABLE_WEB_SEARCH = process.env.ENABLE_WEB_SEARCH === "true";
+export const DATA_DIR = process.env.DATA_DIR || "../data";
+export const MAX_NOTES_CHARS = 200000;
+export const DEFAULT_CHUNK_SIZE = 5000;
