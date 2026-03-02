@@ -1,9 +1,12 @@
-import "dotenv/config";
+import dotenv from "dotenv";
 import express from "express";
 import cors from "cors";
+import { fileURLToPath } from "url";
 import { runsRouter } from "./routes/runs.js";
 import { SERVER_PORT } from "./modules/common/config.js";
 import { audioRoot } from "./modules/common/paths.js";
+
+dotenv.config({ path: fileURLToPath(new URL("./.env", import.meta.url)) });
 
 const app = express();
 
